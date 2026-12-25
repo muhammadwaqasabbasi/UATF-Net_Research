@@ -1,0 +1,11 @@
+# Environment used: Google Colab (Python 3). wfdb version as pinned in the notebook;
+# other versions were the Colab defaults at the time of the runs.
+wfdb==6.2.0
+numpy
+pandas
+scipy
+scikit-learn
+torch
+joblib
+matplotlib
+neurokit2      # Step 2D benchmark only
